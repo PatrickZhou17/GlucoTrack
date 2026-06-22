@@ -14,6 +14,8 @@ The app provides a simple and intuitive interface featuring an **Onboarding Flow
 - 💾 **Jetpack DataStore** for local preference storage  
 - 🧠 **MVVM Architecture** for clean separation of concerns 
 
+## 📸 Demo
+
 | 🤖 Android | 🍏 iOS |
 |:------:|:-------:|
 | <img src="https://github.com/user-attachments/assets/3c750cd5-593c-4153-af07-e1de099283be" width="300"/> | <img src="https://github.com/user-attachments/assets/79dcd62b-dfaf-421b-8642-594085592fbc" width="300"/> |
